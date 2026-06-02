@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Database Final Review | 中英对照</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">Database Course</p>
+        <h1>期末复习中英对照</h1>
+      </div>
+      <label class="search">
+        <span>搜索</span>
+        <input id="searchInput" type="search" placeholder="SQL / 范式 / transaction..." />
+      </label>
+    </header>
+
+    <main class="shell">
+      <aside class="sidebar">
+        <div class="part-tabs" role="tablist" aria-label="Part filter">
+          <button class="part-tab active" data-part="all" type="button">全部</button>
+          <button class="part-tab" data-part="I" type="button">Part I</button>
+          <button class="part-tab" data-part="II" type="button">Part II</button>
+        </div>
+        <nav id="chapterList" class="chapter-list" aria-label="Chapters"></nav>
+      </aside>
+
+      <section class="viewer">
+        <div class="chapter-head">
+          <div>
+            <p id="chapterMeta" class="eyebrow"></p>
+            <h2 id="chapterTitle"></h2>
+          </div>
+          <div class="page-tools" aria-label="Page controls">
+            <button id="prevPage" type="button" title="上一页">‹</button>
+            <label>
+              <span>Page</span>
+              <input id="pageInput" type="number" min="1" value="1" />
+            </label>
+            <span id="pageTotal"></span>
+            <button id="nextPage" type="button" title="下一页">›</button>
+          </div>
+        </div>
+
+        <div class="content-grid">
+          <section class="pdf-pane" aria-label="English slides">
+            <div class="page-label">English PPT</div>
+            <div class="slide-stage">
+              <img id="slideImage" alt="English course slide" />
+            </div>
+            <a id="pdfLink" class="pdf-link" target="_blank" rel="noreferrer">打开原 PDF</a>
+          </section>
+
+          <section class="cn-page" aria-label="Chinese PPT">
+            <div class="page-label">中文 PPT</div>
+            <div id="chinesePage" class="chinese-page-content"></div>
+          </section>
+        </div>
+      </section>
+    </main>
+
+    <script src="data.js"></script>
+    <script src="translations.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
